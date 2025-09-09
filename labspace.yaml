@@ -1,0 +1,33 @@
+title: Docker Model Runner & LangChainJS
+description: Play with (very) Small Language Models.
+
+sections:
+  - title: Introduction
+    contentPath: ./01-introduction/README.md
+  - title: Docker Model Runner
+    contentPath: ./02-docker-model-runner/README.md
+  - title: Simple Completion
+    contentPath: ./03-simple-completion/README.md
+  - title: System Instructions & Streaming Completion
+    contentPath: ./04-streaming-completion/README.md
+  - title: Conversational Memory
+    contentPath: ./05-conversational-memory/README.md
+  - title: More Context and Data
+    contentPath: ./06-add-more-context/README.md
+  - title: Let's talk about RAG
+    contentPath: ./07-let-s-talk-about-rag/README.md    
+  - title: Pizza Expert with RAG
+    contentPath: ./08-pizza-expert-with-rag/README.md
+  - title: Pizza Expert with Agentic Compose
+    contentPath: ./09-agentic-compose/README.md
+  - title: Pizza Expert with Function Calling
+    contentPath: ./10-function-calling/README.md
+  - title: Model Context Protocol
+    contentPath: ./11-mcp-hello-world-server/README.md
+  - title: MCP Client with Node.js
+    contentPath: ./12-connect-mcp-server-with-js/README.md
+  - title: Docker MCP Gateway with the Hawaiian pizza expert
+    contentPath: ./13-pizza-expert-with-mcp-gateway/README.md
+  - title: Key takeaways
+    contentPath: ./14-key-takeaways/README.md
+    

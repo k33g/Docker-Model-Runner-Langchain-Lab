@@ -11,10 +11,8 @@ RUN go mod download
 COPY . .
 
 # Build the application
-RUN <<EOF
-go mod tidy 
-GOOS=${TARGETOS} GOARCH=${TARGETARCH} go build -o mcp-crazy-hawaiian-pizzas-server
-EOF
+RUN go mod tidy && GOOS=${TARGETOS} GOARCH=${TARGETARCH} go build
+
 
 # Final stage
 FROM alpine:latest

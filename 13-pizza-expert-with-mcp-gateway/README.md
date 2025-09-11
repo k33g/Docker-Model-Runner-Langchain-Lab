@@ -53,7 +53,7 @@ docker compose up --build --no-log-prefix
 ### Docker MCP Gateway CLI
 
 ```bash no-copy-button no-run-button
-
+image: docker/mcp-gateway:latest
 ```
 
 

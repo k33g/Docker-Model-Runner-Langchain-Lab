@@ -8,10 +8,8 @@ WORKDIR /app
 COPY . .
 
 RUN <<EOF
-go mod tidy 
-#go build
-GOOS=${TARGETOS} GOARCH=${TARGETARCH} go build
-EOF
+RUN go mod tidy && GOOS=${TARGETOS} GOARCH=${TARGETARCH} go build
+
 
 FROM alpine:latest
 RUN apk --no-cache add ca-certificates wget

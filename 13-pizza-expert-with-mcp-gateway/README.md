@@ -50,6 +50,14 @@ Start:
 docker compose up --build --no-log-prefix
 ```
 
+### Docker MCP Gateway CLI
+
+```bash no-copy-button no-run-button
+
+```
+
+
+
 Connect to the bot:
 ```bash no-copy-button no-run-button
 docker exec -it $(docker compose ps -q pizza-expert-with-mcp) /bin/bash

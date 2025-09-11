@@ -13,7 +13,6 @@ COPY . .
 # Build the application
 RUN go mod tidy && GOOS=${TARGETOS} GOARCH=${TARGETARCH} go build
 
-
 # Final stage
 FROM alpine:latest
 RUN apk --no-cache add ca-certificates wget curl jq

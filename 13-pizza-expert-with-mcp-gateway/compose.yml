@@ -99,3 +99,6 @@ models:
   embedding-model:
     #model: ai/mxbai-embed-large:2.0-F16
     model: ai/granite-embedding-multilingual:latest
+
+x-bake:
+  enabled: false

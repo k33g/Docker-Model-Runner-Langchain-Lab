@@ -23,7 +23,7 @@ async function main() {
 
   const embeddings = new OpenAIEmbeddings({
     model: embeddingsModel,
-    openAIApiKey: "",
+    openAIApiKey: "tada",
     configuration: {
       baseURL: baseURL
     }

@@ -42,7 +42,7 @@ async function main() {
 
   const embeddings = new OpenAIEmbeddings({
     model: embeddingsModel,
-    openAIApiKey: "",
+    openAIApiKey: "tada",
     configuration: {
       baseURL: baseURL
     }
@@ -50,7 +50,7 @@ async function main() {
 
   const chat = new ChatOpenAI({
     model: chatModel,
-    openAIApiKey: "",
+    openAIApiKey: "tada",
     temperature: 0.8,
     configuration: {
       baseURL: baseURL
